@@ -1,16 +1,60 @@
 ╔═════════════════════╗
   MISTOS CHANGELOG
-  Version 5.1
-  Codename: Beta
+  Version 5.2
+  Codename: Stable
 ╚═════════════════════╝
 
 📱 Device : Raven (Pixel 6Pro)
 👨‍💻 Maintainer : Zabuka_Zuzu
-✅ Security : October 2026 (A17)
+✅ Security : November 2026 (A17)
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 ✨ New Features
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🔧 Changelog :-
+- November Security Patch — Latest Android 17 security update
+- Added New HyperOS & Graffiti Style
+- Added Glass Text of clock
+- Added Clock Colour Blend
+- Added Moto Compact Notifications
+- Added Center Alignmed notifications icons
+- Added IOS type Bottom Aligned Notifications
+- Added Custom Fingerprint Unlock Animations
+- Added Custom Toggle Switch
+- Added Custom Media Seekbar
+- Added Mist bar based on Lunaris Bar - Dynamic Island
+- Revamped Updater Ui with Material Ui
+- Revamped About Phone Ui with Material Ui double header
+- Revamped Launcher3 Ui with Material Ui
+- Added Full Screen Extended Brightness slider with options
+- Added Spring Animations to all
+- Apps drawer
+- Added Pin app on all app drawer
+- Added option to select pin app layout & Row & column
+- Added Custom Icon Options
+- Added Homescreen Preview
+- Added QuickSpace & New SmartSpace
+- Added OOS Mistify Based Clock Style
+- Added Custom clour option on Mistify Clock Hours & Minutes
+- Added Font Option on Mistify Clock
+- Added Custom All App Search Style with Placement options
+- Added Background Opacity on Drawer & Recents
+- Added Launcher Focus Mode
+- Added Scrolling Physics on Launcher
+- Added Recent style Preview
+- Added Per app Blur on Recent
+- Added Default Android 17 QS styles
+- Added Data Usage on OS custom panel
+- Added Custom Image On QS tiles Options
+- Fix launcher not applying the icon styles
+- Fix QS not show on Landscape after some time
+- Fix OneUi collapsing toolbar
+- Refactor Spoofing with Evox
+- Added QS Top Header Margin Seekbar
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
 🔧 Changelog :-
 - October Security Patch — Latest Android 17 security update
 - Dynamic Island — Live, interactive pill for ongoing activities
