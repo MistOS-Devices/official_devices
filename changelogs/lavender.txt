@@ -1,13 +1,45 @@
 ╔═════════════════════╗
   MISTOS CHANGELOG
-  Version 5.1
-  Codename: Beta
+  Version 5.2
+  Codename: Stable
 ╚═════════════════════╝
 
 📱 Device : lavender (Redmi Note 7/7S)
 👨‍💻 Maintainer : BULLA
-✅ Security : October 2026 (QPR0)
+✅ Security : December 2026 (QPR0)
 
+
+--------# 01 December 2026 #---------
+- init: rm package cache on early boot.
+- Replaced dolby to Lunaris dolby.
+- Disable default framerate for games.
+- wifi: Enable 802.11ac VHT 80MHz for 5GHz SoftAP.
+- overlay: Add SystemUI restart in restart advanced menu.
+- Optimized charging control.
+- surfaceflinger: disable has wide color display.
+- props: disable blur on app launch.
+- Compile HWUI for performance.
+- Enable full ART optimizations with VDEX/ODEX.
+- Optimize For smoother scrolling and better responsiveness.
+- props: Enable config_avoidGfxAccel.
+- Enable ADPF CPU hints for improved UI performance.
+- rootdir: Adjust permission for notification LED nodes.
+- Disable EGL image tracking.
+- Set ro.surface_flinger.max_frame_buffer_acquired_buffers to 3.
+- DeviceSettings: Add doze help strings.
+- disable auto rotation by default.
+- decrease audio offload buffer size from 256KB to 64KB.
+- rootdir: Import uclamp sysctl tunings.
+- Enable auto_latch_unsignaled.
+- sepolicy: Address some denial.
+- Tune swappiness for zram instead of QCOM's 60.
+- Add RAM-tier memory tuning for 3/4/6 GB variants.
+- Replaced backslashxx kernelsu to SukiSU-Nova.
+- Upstreamed SusFS to 2.3.0.
+- Added support to NoMount.
+- Added support to Droidspace.
+- Update BCR to 3.11.
+- other misc related changes.
 
 --------# 18 OCTOBER 2026 #---------
 - First Official release for lavender.
