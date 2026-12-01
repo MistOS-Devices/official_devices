@@ -487,6 +487,21 @@
         "picobuild": false,
         "minibuild": false,
         "vanillaBuild": false
+    },
+    {
+      "OEM": "Xiaomi",
+      "deviceName": "REDMI 13C 5G / POCO M6 5G",
+      "codename": "air",
+      "maintainer": "Y4shXD",
+      "telegram": "https://t.me/Y4shXD",
+      "donate": "",
+      "enabled": true,
+      "repo": "MistOS-Devices/android_device_xiaomi_air",
+      "build_type": "userdebug",
+      "gappsbuild": true,
+      "picobuild": true,
+      "minibuild": false,
+      "vanillaBuild": false
     }
   ]
 }
