@@ -4,6 +4,59 @@ Device: Devonf
 Device maintainer: user@linux
 
 =====================
+02-12-26
+=====================
+• Initial Android 17 (A17) build
+• Updated to v5.2-Stable
+• Fix WPA3 hotspot client connections
+• extract-files: Skip fake bokeh shutter in libmtkcam_device3_hidl
+• Bring back log_store.ko
+• Drop redundant kernel modules
+• Drop rcu_expedited enablement
+• Drop mmi_relay
+• Stop setting iosched to bfq
+• Drop MTK RPS module
+• MotoActions: Convert TorchAction to a singleton
+• MotoActions: Use current strength level when enabling torch
+• Implement torch light control
+• rootdir: Stop loading fpsgo module
+• Deduplicate modules.load configurations
+• Drop AEE and ATF modules
+• Drop mtk_perf_common module
+• Drop fpsgo modifications from powerhint
+• Drop MediaTek scheduler modules
+• init: Switch to schedutil governor
+• Move to OSS libfmjni
+• Build FMRadio
+• Disable vibrator effects support
+• Switch to OSS BT audio interfaces
+• Ship full firmware with zip
+• Add symlinks for UFS preloader boot regions to support A/B
+• Revert "Rewrite the fingerprint init script"
+• Build dummy libion_mtk
+• MotoActions: Remove help dialog
+• Drop aedv namespace
+• Extract stock audio util library
+• Use soong config to use custom USB gadget rc
+• Build libladder stub
+• Build wlan_assistant daemon from source
+• CarrierConfigOverlayDevonf: Update to U1TNS34.82-12-7-26
+• sepolicy: priv_app -> priv_app_36
+• sepolicy: Label wakeup denials
+• Drop BSP leftovers
+• Move MNL blobs into GNSS section
+• Drop ECC operator lists
+• Move to AOSP Bluetooth Audio impl
+• Deduplicate dynamic sensors HAL SEPolicy rules
+• Don't address persist.vendor.camera.privapp.list
+• vendor_persist_camera_prop -> camera2_extensions_prop
+• power-libperfmgr: Update included soong namespace
+• Remove forced USB host mode in recovery
+• ImsService: Fix ImsKeeperReceiver receiver
+• Update to U1TNS34.82-12-7-26
+• Remove checksum from libtinyxml2-legacy.so entry
+
+=====================
 25-06-26
 =====================
 • Updated to v4.8
