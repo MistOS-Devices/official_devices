@@ -1,0 +1,13 @@
+Device Specific Changelogs:
+Build type: OFFICIAL (Monthly)
+Device: Redmi 13C 5G / POCO M6 5G (air)
+Device maintainer: Y4shXD
+
+=====================
+02-12-26
+=====================
+Device:
+- Initial Official MistOS 5.2-Stable (Android 17) release
+- Included Xiaomi Camera from OS2.0.208.0.VGQMIXM
+- Built kernel from source
+- Clean flash recommended
