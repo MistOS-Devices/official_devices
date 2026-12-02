@@ -1,0 +1,21 @@
+{
+	"response": [
+		{
+			"maintainer": "Y4shXD",
+			"oem": "Xiaomi",
+			"device": "REDMI 13C 5G / POCO M6 5G",
+			"filename": "MistOS-5.2-Stable-17.0-PICO-20261202-1338-air-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/air/MistOS-5.2-Stable-17.0-PICO-20261202-1338-air-OFFICIAL.zip/download",
+			"timestamp": 1796218652,
+			"md5": "8e7d9884795a059324334315712125ab",
+			"sha256": "fb8771612fb1f692a4fb9201f8b5c7e5892b25076e4c98296e3946532616e844",
+			"size": 2025063577,
+			"version": "5.2-Stable",
+			"buildtype": "PICO",
+			"forum": "",
+			"recovery": "",
+			"paypal": "",
+			"telegram": "https://t.me/Y4shXD"
+		}
+	]
+}
