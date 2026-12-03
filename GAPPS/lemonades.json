@@ -2,7 +2,7 @@
 	"response": [
 		{
 			"maintainer": "Spidey",
-			"oem": "Oneplus",
+			"oem": "OnePlus",
 			"device": "9R",
 			"filename": "MistOS-5.2-Stable-17.0-GAPPS-20261125-1001-lemonades-OFFICIAL.zip",
 			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/lemonades/MistOS-5.2-Stable-17.0-GAPPS-20261125-1001-lemonades-OFFICIAL.zip/download",
@@ -15,7 +15,7 @@
 			"forum": "",
 			"recovery": "https://sourceforge.net/projects/project-mistos/files/Android17/lemonades/flashable_files_2026-11-25_10-47-53",
 			"paypal": "",
-			"telegram": "https://t.me/spidet_t"
+			"telegram": "https://t.me/spidey_t"
 		}
 	]
 }

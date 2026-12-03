@@ -1,0 +1,21 @@
+{
+	"response": [
+		{
+			"maintainer": "Spidey",
+			"oem": "OnePlus",
+			"device": "9",
+			"filename": "MistOS-5.2-Stable-17.0-GAPPS-20261203-1551-lemonade-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/lemonade/MistOS-5.2-Stable-17.0-GAPPS-20261203-1551-lemonade-OFFICIAL.zip/download",
+			"timestamp": 1796293215,
+			"md5": "56f9f8023078bd11e8b20cf7ba3d659e",
+			"sha256": "8b9c1b0a7ff70a97007f5f5c78f3d84b694eb84e410bb54aa9145f9ccb195b6e",
+			"size": 3594437150,
+			"version": "5.2-Stable",
+			"buildtype": "GAPPS",
+			"forum": "",
+			"recovery": "https://sourceforge.net/projects/project-mistos/files/Android17/lemonade/flashable_files_2026-12-03_12-08-54",
+			"paypal": "",
+			"telegram": "https://t.me/spidey_t"
+		}
+	]
+}
