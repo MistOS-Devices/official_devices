@@ -1,0 +1,15 @@
+Device Specific Changelogs:
+Build type: OFFICIAL (Monthly)
+Device: lemonade
+Device maintainer: Spidey
+
+=====================
+03-12-26
+=====================
+Device:
+- Thanks to Tony(varakumar02) for all the device trees and helping
+- Comes with levion kernel. Thanks to Tony(varakumar02)
+- Use ksu next spoofed 3.4.2 app for root
+- Includes dolby, oppo cam port from Tony(varakumar02)
+- Includes Oneplus settings
+
