@@ -1,94 +1,13 @@
 Device Specific Changelogs:
 Build type: OFFICIAL (Monthly)
 Device: Fogos
-Device maintainer: JNWSG (JINWOO)
+Device maintainer: 〲🌿𝚂𝚎𝚘𝙹𝚞𝚗𝙷𝚘𝚇🌿 ࿐
 
 =====================
-31-10-2026
+05-12-2026
 =====================
-- Update Firmware V1UGS35H.75-14-9-3-1-4
-- Motorola Sedona Based Tree
-- Implement Flashlight Strength Control 
-- Drop DeviceAsWebcam
-- Drop LiveDisplay
-- Sony Dolby Atmos Added
 - ## Clean Flash Recommended
-
-=====================
-22-06-2026
-=====================
-- Update Firmware V1UGS35H.75-14-3-8
-- Import powerhint from coral
-- Allow games to use 120fps
-- Set ZRAM size to 25%
-- Switch to input current limit node for charge control
-
-=====================
-13-04-2026
-=====================
-- Rebase Device Tree Sources
-- Switched Back To Lineage Kernel
-- Again Add Lineage LiveDisplay
-- Adapt powerhint values for holi
-- Added ViPER4AndroidFX
-
-=====================
-22-03-2026
-=====================
-- Update Firmware V1UGS35H.75-14-3-6
-- Switched To Sedona Kernel
-- Droped Lineage LiveDisplay
-- Fixed Black Screen issue with Fingerprint Unlocking
-- Implement DeviceAsWebcam
-- March Security Patch
-- Fixed Double Tap To Wake
-- Set CPU UP_Rate_Limit To 0 For INTERACTIVE
-- Minor improvement & Lag Free
-
-=====================
-18-11-2025
-=====================
-- November security update
-- Drop QTI perfd blobs
-- Switched to power-libperfmgr over QTI Perf
-- Improved UI and transitions
-
-=====================
-21-10-2025
-=====================
-- synced latest rom source
-- September Security Patch
-- fixed whatsapp call mic issue
-- Kernel is upstreamed to 5.4.300
-
-
-=====================
-08-09-2025
-=====================
-Device:
-- No Device Side Changes
-
-=====================
-02-09-2025
-=====================
-Device :
-- Update Firmware V1UGS35H.75-14-13-1
-- Aug Security Patch
-- Moto Camera Added
-- Switched to XiaomiDolby
-- Implementation Qcom Audio
-- Dropped VIPER4AndroidFX
-
-=====================
-10-08-2025
-=====================
-Device :
-- fix Camera Video Recoding crash
-
-=====================
-10-08-2025
-=====================
-Device:
-- Initial A16 official build
-- July security patch
-- Added AOSPA Dolby + VIPER4AndroidFX
+- Update Firmware V1UGS35H.75-14-9-3-1-6
+- Added separate memory management settings for different RAM variants 
+- Moto Dolby Atmos
+- Moto Camera
