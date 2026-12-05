@@ -1,0 +1,21 @@
+{
+	"response": [
+		{
+			"maintainer": "ShivaOP",
+			"oem": "OnePlus",
+			"device": "giulia",
+			"filename": "MistOS-5.2-Stable-17.0-MINI-20261204-1620-giulia-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/giulia/MistOS-5.2-Stable-17.0-MINI-20261204-1620-giulia-OFFICIAL.zip/download",
+			"timestamp": 1796400550,
+			"md5": "50a51a0ea70a539a9bf858c7ca008013",
+			"sha256": "e751a3b800eb367e75377f056378a99c8c12584b7d5257a03fea1f5d842de7f4",
+			"size": 4494165851,
+			"version": "5.2-Stable",
+			"buildtype": "MINI",
+			"forum": "",
+			"recovery": "",
+			"paypal": "",
+			"telegram": "http://t.me/shivaromhub"
+		}
+	]
+}
