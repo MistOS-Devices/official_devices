@@ -499,8 +499,8 @@
       "repo": "MistOS-Devices/android_device_xiaomi_air",
       "build_type": "userdebug",
       "gappsbuild": true,
-      "picobuild": true,
-      "minibuild": false,
+      "picobuild": false,
+      "minibuild": true,
       "vanillaBuild": false
     }
   ]
