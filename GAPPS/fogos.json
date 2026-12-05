@@ -1,21 +1,21 @@
 {
 	"response": [
 		{
-			"maintainer": "JNWSG",
+			"maintainer": "〲🌿𝚂𝚎𝚘𝙹𝚞𝚗𝙷𝚘𝚇🌿 ࿐",
 			"oem": "Motorola",
 			"device": "fogos",
-			"filename": "MistOS-5.1-Beta-17.0-GAPPS-20261031-1331-fogos-OFFICIAL.zip",
-			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/fogos/MistOS-5.1-Beta-17.0-GAPPS-20261031-1331-fogos-OFFICIAL.zip/download",
-			"timestamp": 1793453341,
-			"md5": "1a4faf0fc6e6cda1525657b3f80a28f1",
-			"sha256": "df12e497acd40db7d1c5c0e77244aede36eaaa15a4ceb291fba30b71af20f329",
-			"size": 3126366537,
-			"version": "5.1-Beta",
+			"filename": "MistOS-5.2-Stable-17.0-GAPPS-20261205-0901-fogos-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/fogos/MistOS-5.2-Stable-17.0-GAPPS-20261205-0901-fogos-OFFICIAL.zip/download",
+			"timestamp": 1796461197,
+			"md5": "827ee05d576a0015414e750b3a85dbe0",
+			"sha256": "d8779e87962bcb9271e389d3b1556cdfb71f4504584cd4eb24f042f89b4ed395",
+			"size": 3390357833,
+			"version": "5.2-Stable",
 			"buildtype": "GAPPS",
 			"forum": "",
 			"recovery": "",
 			"paypal": "",
-			"telegram": "https://t.me/JNW_HUB"
+			"telegram": "https://t.me/SeoJunHoX"
 		}
 	]
 }
