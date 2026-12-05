@@ -1,22 +1,21 @@
 {
-        "response": [
-                {
-                        "maintainer": "ShivaOP",
-                        "oem": "OnePlus",
-                        "device": "giuliac",
-                        "filename": "MistOS-5.1-Beta-17.0-MINI-20261029-1302-giuliac-OFFICIAL.zip",
-                        "download": "https://sourceforge.net/projects/project-mistos/files/Android17/giuliac/MistOS-5.1-Beta-17.0-MINI-20261029-1302-giuliac-OFFICIAL.zip/download",
-                        "timestamp": 1793278920,
-                        "md5": "c8598441d63aadc8c77ca894e90f064e",
-                        "sha256": "24ae87db8d2942151a50dd35db0bea4c8d956bc9143591fda58fe9d998b93760",
-                        "size": 4512882245,
-                        "version": "5.1-Beta",
-                        "buildtype": "MINI",
-                        "forum": "",
-                        "recovery": "https://drive.google.com/drive/folders/1Zu-yTj7eFqE1i05uSIuq2bq3fv4a8FnP?usp=drive_link",
-                        "paypal": "",
-                        "telegram": "http://t.me/shivaromhub"
-                }
-        ]
+	"response": [
+		{
+			"maintainer": "ShivaOP",
+			"oem": "OnePlus",
+			"device": "giuliac",
+			"filename": "MistOS-5.2-Stable-17.0-MINI-20261205-1056-giuliac-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/giuliac/MistOS-5.2-Stable-17.0-MINI-20261205-1056-giuliac-OFFICIAL.zip/download",
+			"timestamp": 1796467648,
+			"md5": "c34feec992e13cf8e5f4337d8f4e44d6",
+			"sha256": "85755bf6f6ceb95e81b83b03a7bbdc820df92bd3c09e355696d6aef5969469f0",
+			"size": 4536531949,
+			"version": "5.2-Stable",
+			"buildtype": "MINI",
+			"forum": "",
+			"recovery": "",
+			"paypal": "",
+			"telegram": "http://t.me/shivaromhub"
+		}
+	]
 }
-
