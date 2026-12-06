@@ -4,6 +4,17 @@ Device: Redmi 13C 5G / POCO M6 5G (air)
 Device maintainer: Y4shXD
 
 =====================
+05-12-26
+=====================
+Device:
+- Switched to MINI GApps build
+- Fixed Cloud Backup Restore permissions
+- Fixed halved screen brightness and calibrated auto-brightness curve
+- Fixed screen recording and hardware video encoding
+- Fixed GPU DVFS frequency scaling
+- Clean flash recommended
+
+=====================
 02-12-26
 =====================
 Device:
