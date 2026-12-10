@@ -487,6 +487,21 @@
       "picobuild": false,
       "minibuild": true,
       "vanillaBuild": false
+    },
+    {
+      "OEM": "Xiaomi",
+      "deviceName": "Poco X4 Pro 5G",
+      "codename": "veux",
+      "maintainer": "Spidey",
+      "telegram": "https://t.me/spidey_t",
+      "donate": "",
+      "enabled": true,
+      "repo": "MistOS-Devices/device_xiaomi_veux",
+      "build_type": "userdebug",
+      "gappsbuild": true,
+      "picobuild": false,
+      "minibuild": false,
+      "vanillaBuild": false
     }
   ]
 }
