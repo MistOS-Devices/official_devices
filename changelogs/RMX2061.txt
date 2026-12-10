@@ -3,6 +3,11 @@ Build type: Official
 Device: Realme 6 Pro (RMX2061)
 Device maintainer: Shahid Shamim
 
+=====================
+10-12-26
+=====================
+Device:
+- Release Official MistOS 5.2-Stable (Android 17)
 
 =====================
 29-10-2026
