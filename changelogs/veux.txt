@@ -1,0 +1,8 @@
+Device Specific Changelogs:
+Device: veux
+Device maintainer: Spidey
+=====================
+12-12-2026
+=====================
+Has KSU by default use midorisu manager
+Has dolby from ghosuto
