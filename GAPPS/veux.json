@@ -1,0 +1,21 @@
+{
+	"response": [
+		{
+			"maintainer": "Spidey",
+			"oem": "Xiaomi",
+			"device": "Poco X4 Pro 5G",
+			"filename": "MistOS-5.2-Stable-17.0-GAPPS-20261212-0952-veux-OFFICIAL.zip",
+			"download": "https://sourceforge.net/projects/project-mistos/files/Android17/veux/MistOS-5.2-Stable-17.0-GAPPS-20261212-0952-veux-OFFICIAL.zip/download",
+			"timestamp": 1797069033,
+			"md5": "61e36dcade6fca0d82ceeb1883c76e83",
+			"sha256": "15abeadfebc0503b6a04d9b7da6abb12d81a8419eae4749eebc56295936a3bc7",
+			"size": 2988123285,
+			"version": "5.2-Stable",
+			"buildtype": "GAPPS",
+			"forum": "",
+			"recovery": "https://sourceforge.net/projects/project-mistos/files/Android17/veux/flashable_files_2026-12-12_12-41-11/",
+			"paypal": "https://t.me/spidey_update/213",
+			"telegram": "https://t.me/spidey_t"
+		}
+	]
+}
