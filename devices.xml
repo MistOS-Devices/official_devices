@@ -35,5 +35,6 @@
   <project name="device_oneplus_lemonade" />
   <project name="android_device_xiaomi_air" />
   <project name="device_xiaomi_veux" />
+  <project name="android_device_xiaomi_tornado" />
 </manifest>
 
