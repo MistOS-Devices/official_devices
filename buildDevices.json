@@ -502,6 +502,21 @@
       "picobuild": false,
       "minibuild": false,
       "vanillaBuild": true
+    },
+    {
+      "OEM": "Xiaomi",
+      "deviceName": "REDMI 15C 5G / REDMI 15R 5G / REDMI 17C 5G / POCO C85 5G",
+      "codename": "tornado",
+      "maintainer": "Y4shXD",
+      "telegram": "https://t.me/Y4shXD",
+      "donate": "",
+      "enabled": true,
+      "repo": "MistOS-Devices/android_device_xiaomi_tornado",
+      "build_type": "userdebug",
+      "gappsbuild": true,
+      "picobuild": true,
+      "minibuild": false,
+      "vanillaBuild": false
     }
   ]
 }
