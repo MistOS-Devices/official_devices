@@ -4,6 +4,21 @@ Device: Redmi 13C 5G / POCO M6 5G (air)
 Device maintainer: Y4shXD
 
 =====================
+25-12-26
+=====================
+Device:
+- Added Dolby Atmos (tuned for single speaker)
+- Boosted speaker volume and fixed rattle/muffled sound at high volume
+- Fixed call echo and improved mic quality in calls and recordings
+- Fixed GPS
+- Fixed device name and model on all Redmi 13C 5G / POCO M6 5G variants
+- Fixed CPU staying clocked high when idle (better battery and less heat)
+- Smoother display, scrolling and app opening
+- Better RAM management, apps stay open longer on 4GB
+- Kept background app updates off the big cores so it doesn't stutter
+- Fixed CPU scaling and a couple of minor permission issues
+
+=====================
 05-12-26
 =====================
 Device:
