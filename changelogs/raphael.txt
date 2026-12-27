@@ -1,13 +1,42 @@
 ╔═════════════════════╗
   MISTOS CHANGELOG
-  Version 5.1
-  Codename: Beta
+  Version 5.2
+  Codename: Stable
 ╚═════════════════════╝
 
 📱 Device : raphael (Redmi K20 Pro)
 👨‍💻 Maintainer : BULLA
-✅ Security : October 2026 (QPR0)
+✅ Security : December 2026 (QPR0)
 
+
+--------# 27 DECEMBER 2026 #---------
+- Updated kernel to 6.12.123.
+- Integrated Leica Cam v6.
+- Implemented the HyperOS Leica Camera icon and fixed the ugly-looking icon.
+- Improved camera processing, HDR and Night Mode.
+- Enabled stabilised 4K and 1080p 60 FPS recording.
+- Added Super Portrait for low-light selfies.
+- Improved rear portrait processing.
+- Reduced excessive camera sharpening.
+- Improved camera and audio HAL integration.
+- Added Hi-Fi mode toggle in Parts.
+- Improved zRAM management with MMD.
+- Switched to OSS libqtigef.
+- Updated Wi-Fi roaming behaviour.
+- Improved HDR, zoom and portrait processing in MiuiCamera.
+- Added faster shutter for moving faces.
+- Enabled parallel image processing.
+- Added additional camera features and slimming controls.
+- Updated camera profiles and SELinux policies.
+- Removed unused vendor blobs.
+- Added 64-bit audio blobs.
+- Improved OpenCL compatibility.
+- Added Droidspaces container support and KSU NoMount.
+- Enabled BTF support.
+- Improved camera, DRM and audio handling.
+- Applied FastRPC and secure video fixes.
+- Synced hardware repositories with LineageOS lineage-24.0.
+- Added IMiFace interface to FCM.
 
 --------# 17 OCTOBER 2026 #---------
 - Integrated Leica MIUI Camera 5.0 port with required libraries, fonts, and filter thumbnails.
